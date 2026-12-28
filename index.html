@@ -1,436 +1,138 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="he" dir="rtl">
 <head>
-<script>document.documentElement.classList.add('js');</script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ל.א.ה דיגיטל - בית לנכסים דיגיטליים מדידים</title>
-<meta name="description" content="ל.א.ה דיגיטל בונה ומשביחה נכסים דיגיטליים בנישות ממוקדות: פלטפורמות, מחשבונים, מערכות לידים ואתרי נישה שניתן להפעיל, לפתח או למכור.">
-
-<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-
-<!-- TODO: set canonical URL once the final domain is live -->
-<!-- <link rel="canonical" href="https://REPLACE_WITH_FINAL_DOMAIN/"> -->
-
-<meta property="og:title" content="ל.א.ה דיגיטל - בית לנכסים דיגיטליים מדידים">
-<meta property="og:description" content="ל.א.ה דיגיטל בונה ומשביחה נכסים דיגיטליים בנישות ממוקדות: פלטפורמות, מחשבונים, מערכות לידים ואתרי נישה שניתן להפעיל, לפתח או למכור.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="he_IL">
-<!-- TODO: set og:url once the final domain is live -->
-<!-- <meta property="og:url" content="https://REPLACE_WITH_FINAL_DOMAIN/"> -->
-<!-- TODO: og:image needs an absolute URL once the domain is live, e.g. https://REPLACE_WITH_FINAL_DOMAIN/assets/og-image.svg -->
-
-<meta name="twitter:card" content="summary_large_image">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&family=Assistant:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ל.א.ה דיגיטל | בונים נכסים דיגיטליים שאפשר למדוד</title>
+  <meta name="description" content="ל.א.ה דיגיטל בונה ומפעילה נכסים דיגיטליים: FINZO, אתר מחשבונים ומדריכים לכסף של משק הבית, ו-BOQ Pro, מערכת הנדסה ורכש בפיתוח.">
+  <meta property="og:title" content="ל.א.ה דיגיטל | בונים נכסים דיגיטליים שאפשר למדוד">
+  <meta property="og:description" content="פלטפורמות, מחשבונים ומערכות שאנחנו בונים, מפעילים ומשביחים.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <!-- Social networks need an absolute image URL: prefix the final domain once it is set. -->
+  <meta property="og:image" content="/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f6f7f6">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="./script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">דלג לתוכן הראשי</a>
 
-  <a class="skip-link" href="#main-content">דלג לתוכן הראשי</a>
-
-  <!-- ============ NAV (centered tabs) ============ -->
   <header class="site-header">
-    <div class="wrap">
-      <!-- TODO: assets/logo.svg uses dark text and doesn't work on this dark background. Need final light logo asset for dark background; keeping the text+dot lockup below until then. -->
-      <a href="#top" class="logo">
-        <span>ל</span><span class="dot dot--turquoise"></span><span>א</span><span class="dot dot--indigo"></span><span>ה</span>
-        <span class="brand-suffix">דיגיטל</span>
-      </a>
-      <nav class="nav-pill">
-        <a href="#brands">הנכסים שלנו</a>
-        <a href="#what">מה אנחנו עושים</a>
+    <div class="wrap header-row">
+      <a href="#top" class="logo" aria-label="ל.א.ה דיגיטל, לראש העמוד">ל<i></i>א<i></i>ה <span>דיגיטל</span></a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">תפריט</button>
+      <nav id="nav" class="nav" aria-label="ניווט ראשי">
+        <a href="#assets">הנכסים</a>
+        <a href="#method">איך מחליטים</a>
         <a href="#model">המודל</a>
-        <a href="#criteria">מה נחשב נכס טוב</a>
+        <a href="#contact" class="btn btn--primary btn--small">יצירת קשר</a>
       </nav>
-      <a href="#contact" class="nav-cta">דברו איתנו</a>
-
-      <div class="mobile-nav-toggle">
-        <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="פתיחת תפריט ניווט">
-        <label for="nav-toggle" class="nav-toggle-btn" aria-hidden="true">
-          <span></span><span></span><span></span>
-        </label>
-        <nav class="mobile-nav" aria-label="ניווט נייד">
-          <a href="#brands">הנכסים שלנו</a>
-          <a href="#what">מה אנחנו עושים</a>
-          <a href="#model">המודל</a>
-          <a href="#criteria">מה נחשב נכס טוב</a>
-          <a href="#contact" class="mobile-nav__cta">דברו איתנו</a>
-        </nav>
-      </div>
     </div>
   </header>
 
-  <main id="main-content" tabindex="-1">
-  <!-- ============ HERO ============ -->
-  <section id="top" class="hero section-border">
-    <div class="hero__glow-top"></div>
-    <div class="hero__glow-bottom"></div>
+  <main id="main" tabindex="-1">
+    <section id="top" class="wrap hero">
+      <div class="hero-copy">
+        <h1>בונים נכסים דיגיטליים שאפשר <em>למדוד</em>, להשביח או למכור.</h1>
+        <p>אנחנו בונים ומפעילים פלטפורמות, מחשבונים ומערכות בנישות ממוקדות. מה שמוכיח ביקוש ממשיך לגדול.</p>
+        <div class="actions">
+          <a href="#contact" class="btn btn--primary">דברו איתנו</a>
+          <a href="#assets" class="btn btn--quiet">לנכסים שלנו</a>
+        </div>
+      </div>
+      <figure class="shot">
+        <a href="https://www.finzo.co.il/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="noopener">
+          <img src="./assets/finzo-home.jpg" alt="דף הבית של FINZO: עושים סדר בכסף" width="1440" height="900">
+        </a>
+        <figcaption><b>FINZO</b> באוויר עכשיו, ב-<span dir="ltr">finzo.co.il</span></figcaption>
+      </figure>
+    </section>
 
-    <div class="wrap">
-      <div class="hero__badge reveal" style="animation-delay:0.02s">
-        <span class="pulse-dot">
-          <span class="pulse-dot__ring"></span>
-          <span class="pulse-dot__core"></span>
-        </span>
-        <span class="hero__badge-text">בית לבניית נכסים דיגיטליים</span>
-      </div>
+    <section id="assets" class="band" aria-labelledby="assets-title">
+      <div class="wrap">
+        <h2 id="assets-title" class="reveal">הנכסים שלנו</h2>
 
-      <h1 class="reveal" style="animation-delay:0.1s">בונים נכסים דיגיטליים<br>שאפשר <span class="accent">למדוד</span>, להשביח או למכור.</h1>
-      <p class="hero__lead reveal" style="animation-delay:0.18s">ל.א.ה דיגיטל מפתחת נכסים דיגיטליים בנישות ממוקדות: פלטפורמות, מחשבונים, מערכות לידים ואתרי נישה שמטרתם לייצר ביקוש, דאטה ושווי עסקי לאורך זמן.</p>
-      <div class="hero__actions reveal" style="animation-delay:0.26s">
-        <a href="#brands" class="btn btn--white">הנכסים שלנו</a>
-        <a href="#contact" class="btn btn--ghost">בדיקת שיתוף פעולה</a>
-      </div>
+        <article class="asset reveal">
+          <header>
+            <h3 dir="ltr">FINZO</h3>
+            <span class="status status--live">פעיל</span>
+          </header>
+          <div class="asset-body">
+            <p>מחשבונים ומדריכים חינמיים בעברית, בלי הרשמה, למי שרוצה לעשות סדר בכסף לפני החלטה.</p>
+            <ul class="topics" aria-label="תחומים">
+              <li>משכנתא</li><li>קניית דירה</li><li>חובות והלוואות</li><li>תקציב משפחתי</li><li>חיסכון ופנסיה</li>
+            </ul>
+            <a class="btn btn--primary" href="https://www.finzo.co.il/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=assets" target="_blank" rel="noopener">למחשבונים של FINZO</a>
+          </div>
+        </article>
 
-      <!-- floating brand chips -->
-      <div class="brand-chips reveal" style="animation-delay:0.34s">
-        <div class="brand-chip">
-          <span class="dot dot--turquoise"></span>
-          <span class="name">FINZO</span>
-          <span class="status">· פעיל</span>
-        </div>
-        <div class="brand-chip">
-          <span class="dot dot--indigo"></span>
-          <span class="name name--dim">BOQ Pro</span>
-          <span class="status">· בפיתוח</span>
-        </div>
-        <div class="brand-chip">
-          <span class="dot dot--muted"></span>
-          <span class="name name--dim">נכס עתידי</span>
-          <span class="status">· בבדיקה</span>
-        </div>
+        <article class="asset reveal">
+          <header>
+            <h3><img src="./assets/boqpro-logo.svg" alt="BOQ Pro" width="180" height="48"></h3>
+            <span class="status">בפיתוח</span>
+          </header>
+          <div class="asset-body">
+            <p>מערכת לחברות הנדסה: תמחור כתבי כמויות, השוואת הצעות ומאגר ספקים.</p>
+            <a class="text-link" href="#contact">עניין ב-BOQ Pro? כתבו לנו</a>
+          </div>
+        </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============ BRANDS / PORTFOLIO ============ -->
-  <section id="brands" class="brands section-border">
-    <div class="wrap">
-      <div class="section-head reveal-on-scroll">
-        <div>
-          <div class="eyebrow">הנכסים שלנו</div>
-          <h2>נכסים דיגיטליים שאנחנו בונים ומפעילים</h2>
-        </div>
-        <p>כל נכס נבנה סביב צורך ברור, קהל יעד מוגדר ויכולת מדידה. המטרה היא ליצור נכס שאפשר להפעיל, להשביח, להחזיק לאורך זמן או למכור לגורם מתאים.</p>
+    <section id="method" class="wrap section split" aria-labelledby="method-title">
+      <div class="split-head reveal">
+        <h2 id="method-title">איך מחליטים במה להשקיע</h2>
+        <p>לפני שנכס מקבל עוד זמן וכסף, הוא צריך לענות על ארבע שאלות.</p>
+        <dl class="criteria">
+          <div><dt>צורך ברור</dt><dd>יש קהל עם בעיה אמיתית, לא רק רעיון שנשמע מעניין.</dd></div>
+          <div><dt>אפשר למדוד</dt><dd>פניות, שימוש, איכות לידים או עניין עסקי.</dd></div>
+          <div><dt>תפעול פשוט</dt><dd>לא תלוי בעבודה ידנית כבדה כדי להמשיך לפעול.</dd></div>
+          <div><dt>שווי עתידי</dt><dd>אפשר להחזיק, להשביח, לשתף פעולה או למכור.</dd></div>
+        </dl>
       </div>
+      <ol class="steps">
+        <li class="reveal"><h3>מאתרים צורך</h3><p>בודקים תחום, קהל יעד, כאב ברור ואפשרות לייצר ביקוש.</p></li>
+        <li class="reveal"><h3>בונים גרסה רזה</h3><p>מוצר ראשון וממוקד שאפשר להשיק ולבדוק.</p></li>
+        <li class="reveal"><h3>מודדים ביקוש</h3><p>מחברים תוכן ותנועה, ובודקים שימוש, פניות ועלות הגעה למשתמש.</p></li>
+        <li class="reveal"><h3>מחליטים</h3><p>ממשיכים, משפרים, מוכרים או סוגרים. לפי נתונים.</p></li>
+      </ol>
+    </section>
 
-      <!-- FEATURED: FINZO -->
-      <div class="featured-brand reveal-on-scroll">
-        <div class="browser-frame">
-          <div class="browser-frame__bar">
-            <span class="browser-frame__dot"></span>
-            <span class="browser-frame__dot"></span>
-            <span class="browser-frame__dot"></span>
-            <span class="browser-frame__url">finzo.co.il</span>
-          </div>
-          <div class="shot-placeholder shot-placeholder--logo">
-            <img src="./assets/finzo-logo.png" alt="FINZO" class="shot-placeholder__logo">
-            <span>תצוגת האתר המלאה תתווסף בהמשך</span>
-          </div>
-        </div>
-        <div class="featured-brand__info">
-          <div class="featured-brand__title-row">
-            <span class="name">FINZO</span>
-            <span class="status-pill status-pill--live"><span class="dot"></span>פעיל</span>
-          </div>
-          <p class="featured-brand__desc">FINZO היא פלטפורמה בתחום המשכנתאות שמחברת בין משתמשים ליועצי משכנתאות, באמצעות מחשבון, תהליך לידים וכלים דיגיטליים שמיועדים למדידה ושיפור.</p>
-          <div class="tag-row">
-            <span class="tag">משכנתאות</span>
-            <span class="tag">לידים</span>
-            <span class="tag">מחשבון פיננסי</span>
-            <span class="tag">יועצי משכנתאות</span>
-          </div>
-          <a href="#contact" class="btn btn--turquoise">לפרטים על FINZO <span class="btn__arrow">←</span></a>
-        </div>
-      </div>
-
-      <!-- two more slots -->
-      <div class="brand-grid">
-        <div class="brand-card reveal-on-scroll">
-          <div class="brand-card__shot browser-frame browser-frame--sm">
-            <div class="browser-frame__bar">
-              <span class="browser-frame__dot"></span>
-              <span class="browser-frame__dot"></span>
-              <span class="browser-frame__dot"></span>
-            </div>
-            <div class="shot-placeholder shot-placeholder--sm shot-placeholder--logo">
-              <img src="./assets/boqpro-logo.svg" alt="BOQ Pro" class="shot-placeholder__logo">
-              <span>תצוגת המערכת תתווסף בהמשך</span>
-            </div>
-          </div>
-          <div class="brand-card__meta">
-            <div>
-              <div class="brand-card__name">BOQ Pro</div>
-              <div class="brand-card__sub">מערכת הנדסה ורכש</div>
-            </div>
-            <span class="status-pill status-pill--dev"><span class="dot"></span>בפיתוח</span>
-          </div>
-          <p class="brand-card__desc">מערכת לתמחור כתבי כמויות, השוואת הצעות ומאגר ספקים לחברות הנדסה.</p>
-          <div class="brand-card__tags">
-            <span class="tag">הנדסה</span>
-            <span class="tag">רכש</span>
-            <span class="tag">כתבי כמויות</span>
-            <span class="tag">מאגר ספקים</span>
-          </div>
-        </div>
-        <div class="brand-card reveal-on-scroll">
-          <div class="brand-card__shot browser-frame browser-frame--sm">
-            <div class="browser-frame__bar">
-              <span class="browser-frame__dot"></span>
-              <span class="browser-frame__dot"></span>
-              <span class="browser-frame__dot"></span>
-            </div>
-            <div class="shot-placeholder shot-placeholder--sm">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
-              <span>תצוגה תתווסף כאן</span>
-            </div>
-          </div>
-          <div class="brand-card__meta">
-            <div>
-              <div class="brand-card__name">נכס עתידי</div>
-              <div class="brand-card__sub">בבדיקה</div>
-            </div>
-            <span class="status-pill status-pill--soon"><span class="dot"></span>בבדיקה</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ WHAT WE DO ============ -->
-  <section id="what" class="what section-border">
-    <div class="wrap">
-      <div class="section-head section-head--center reveal-on-scroll">
-        <div class="eyebrow">מה אנחנו עושים</div>
-        <h2>מאתרים צורך, בונים נכס, מודדים תוצאה</h2>
-        <p>אנחנו בונים נכסים דיגיטליים סביב צורך עסקי ברור, ומשפרים אותם לפי ביקוש, שימוש, דאטה ותוצאה.</p>
-      </div>
-      <div class="card-grid">
-        <div class="feature-card reveal-on-scroll">
-          <span class="feature-card__index">01</span>
-          <div class="feature-card__dot feature-card__dot--turquoise"></div>
-          <h3>מאתרים צורך</h3>
-          <p>בודקים תחום, קהל יעד, כאב ברור ואפשרות לייצר ביקוש אמיתי.</p>
-        </div>
-        <div class="feature-card reveal-on-scroll">
-          <span class="feature-card__index">02</span>
-          <div class="feature-card__dot feature-card__dot--indigo"></div>
-          <h3>בונים מוצר רזה</h3>
-          <p>מפתחים גרסה ראשונה ממוקדת שאפשר להשיק, לבדוק ולשפר.</p>
-        </div>
-        <div class="feature-card reveal-on-scroll">
-          <span class="feature-card__index">03</span>
-          <div class="feature-card__dot feature-card__dot--turquoise"></div>
-          <h3>מייצרים ביקוש</h3>
-          <p>מחברים תוכן, תנועה ולידים כדי לבדוק אם השוק מגיב בפועל.</p>
-        </div>
-        <div class="feature-card reveal-on-scroll">
-          <span class="feature-card__index">04</span>
-          <div class="feature-card__dot feature-card__dot--indigo"></div>
-          <h3>מודדים דאטה</h3>
-          <p>בודקים שימוש, פניות, איכות לידים ועלות הגעה למשתמש רלוונטי.</p>
-        </div>
-        <div class="feature-card reveal-on-scroll">
-          <span class="feature-card__index">05</span>
-          <div class="feature-card__dot feature-card__dot--turquoise"></div>
-          <h3>משביחים נכס</h3>
-          <p>משפרים את המוצר, התוכן והתהליך כדי להגדיל ערך לאורך זמן.</p>
-        </div>
-        <div class="feature-card feature-card--accent reveal-on-scroll">
-          <span class="feature-card__index">06</span>
-          <div class="feature-card__dots">
-            <div class="feature-card__dot feature-card__dot--turquoise"></div>
-            <div class="feature-card__dot feature-card__dot--indigo"></div>
-          </div>
-          <h3>מחליטים עסקית</h3>
-          <p>ממשיכים, משפרים, מוכרים או סוגרים לפי נתונים ולא לפי התלהבות.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ MODEL ============ -->
-  <section id="model" class="model section-border">
-    <div class="wrap">
-      <div class="model__card reveal-on-scroll">
-        <div class="model__monogram">
-          <span>ל</span>
-          <span class="signal-dot signal-dot--turquoise"></span>
-          <span>א</span>
-          <span class="signal-dot signal-dot--indigo"></span>
-          <span>ה</span>
-        </div>
-        <div class="model__flow">
-          <span>קהל ותנועה</span>
-          <span class="model__flow-line"></span>
-          <span>ערך עסקי</span>
-        </div>
-        <p class="model__caption">הנקודה שבין האותיות היא נקודת החיבור — בין קהל, דאטה ותוצאה.</p>
-      </div>
-      <div class="model__content reveal-on-scroll">
-        <div class="eyebrow">המודל</div>
-        <h2>חברת אם, לא סוכנות פרויקטים</h2>
+    <section id="model" class="band band--dark" aria-labelledby="model-title">
+      <div class="wrap model reveal">
+        <h2 id="model-title">חברת אם, לא סוכנות פרויקטים</h2>
         <p>אנחנו לא בונים פרויקט ונעלמים. אנחנו חושבים כמו בעלי נכס: מה מייצר ביקוש, מה אפשר למדוד, ומה יכול להפוך לשווי לאורך זמן. כל נכס יכול להמשיך לפעול תחת ל.א.ה דיגיטל, להפוך לשיתוף פעולה או להימכר לגורם מתאים.</p>
-        <div class="model__list">
-          <div class="model__item">
-            <div class="model__item-dot model__item-dot--turquoise"></div>
-            <div>
-              <div class="model__item-title">בעלות ואחריות</div>
-              <div class="model__item-desc">אנחנו מתייחסים לכל נכס כאל תשתית עסקית שצריכה לעבוד לאורך זמן.</div>
-            </div>
-          </div>
-          <div class="model__item">
-            <div class="model__item-dot model__item-dot--indigo"></div>
-            <div>
-              <div class="model__item-title">חשיבה של מוצר</div>
-              <div class="model__item-desc">כל החלטה נמדדת לפי שימוש, ביקוש, דאטה ושווי עתידי.</div>
-            </div>
-          </div>
-          <div class="model__item">
-            <div class="model__item-dot model__item-dot--turquoise"></div>
-            <div>
-              <div class="model__item-title">מדידה לפני התלהבות</div>
-              <div class="model__item-desc">ממשיכים להשקיע רק במה שמוכיח שיש לו ביקוש ותוצאה.</div>
-            </div>
-          </div>
-        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============ CRITERIA ============ -->
-  <section id="criteria" class="numbers section-border">
-    <div class="wrap">
-      <div class="section-head section-head--center reveal-on-scroll">
-        <h2>מה נחשב נכס טוב?</h2>
+    <section id="contact" class="wrap section split" aria-labelledby="contact-title">
+      <div class="split-head reveal">
+        <h2 id="contact-title">על מה נדבר?</h2>
+        <p>בחרו נושא והמייל ייפתח עם כותרת מוכנה.</p>
+        <p class="email-row">
+          <span dir="ltr">lemarketingx@gmail.com</span>
+          <button type="button" class="copy-btn" data-copy="lemarketingx@gmail.com" hidden>העתקה</button>
+        </p>
+        <p class="sr-only" role="status" id="copy-status"></p>
       </div>
-      <div class="card-grid card-grid--4">
-        <div class="feature-card reveal-on-scroll">
-          <span class="feature-card__index">01</span>
-          <div class="feature-card__dot feature-card__dot--turquoise"></div>
-          <h3>צורך ברור</h3>
-          <p>יש קהל עם בעיה אמיתית ולא רק רעיון שנשמע מעניין.</p>
-        </div>
-        <div class="feature-card reveal-on-scroll">
-          <span class="feature-card__index">02</span>
-          <div class="feature-card__dot feature-card__dot--indigo"></div>
-          <h3>יכולת מדידה</h3>
-          <p>אפשר למדוד פניות, שימוש, איכות לידים או עניין עסקי.</p>
-        </div>
-        <div class="feature-card reveal-on-scroll">
-          <span class="feature-card__index">03</span>
-          <div class="feature-card__dot feature-card__dot--turquoise"></div>
-          <h3>תפעול פשוט</h3>
-          <p>הנכס לא תלוי בעבודה ידנית כבדה כדי להמשיך לפעול.</p>
-        </div>
-        <div class="feature-card reveal-on-scroll">
-          <span class="feature-card__index">04</span>
-          <div class="feature-card__dot feature-card__dot--indigo"></div>
-          <h3>שווי עתידי</h3>
-          <p>יש אפשרות להחזיק, להשביח, לשתף פעולה או למכור את הנכס בהמשך.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ CTA ============ -->
-  <section id="contact" class="cta">
-    <div class="wrap">
-      <div class="cta__panel reveal-on-scroll">
-        <div class="cta__glow-top"></div>
-        <div class="cta__glow-bottom"></div>
-        <div class="cta__grid">
-          <div>
-            <h2>יש רעיון או עניין<br>בנכס דיגיטלי?</h2>
-            <p>אפשר לפנות לגבי שיתוף פעולה, בדיקת כדאיות, רכישת נכס דיגיטלי או עניין עסקי ב־FINZO / BOQ Pro.</p>
-          </div>
-          <!-- TODO: Replace with real WhatsApp number once available. -->
-          <!-- Note: Resend/domain verification only applies if an automated contact-form backend is added later; this mailto link doesn't use it. -->
-          <div class="cta__actions">
-            <a href="mailto:lemarketingx@gmail.com" class="btn btn--white">שליחת פנייה עסקית</a>
-            <a href="https://wa.me/REPLACE_WITH_REAL_PHONE" class="btn btn--ghost">פתיחת שיחה בוואטסאפ</a>
-            <div class="cta__contact-line">לפניות עסקיות: lemarketingx@gmail.com</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+      <ul class="topics-list reveal">
+        <li><a href="mailto:lemarketingx@gmail.com?subject=%5B%D7%90%D7%AA%D7%A8%20%D7%9C.%D7%90.%D7%94%5D%20%D7%A9%D7%99%D7%AA%D7%95%D7%A3%20%D7%A4%D7%A2%D7%95%D7%9C%D7%94"><b>שיתוף פעולה</b><span>יש לכם קהל, תחום או יכולת שמתחברים לאחד הנכסים</span></a></li>
+        <li><a href="mailto:lemarketingx@gmail.com?subject=%5B%D7%90%D7%AA%D7%A8%20%D7%9C.%D7%90.%D7%94%5D%20%D7%A8%D7%9B%D7%99%D7%A9%D7%AA%20%D7%A0%D7%9B%D7%A1"><b>רכישת נכס</b><span>מעניין אתכם לקנות נכס דיגיטלי או להשקיע בו</span></a></li>
+        <li><a href="mailto:lemarketingx@gmail.com?subject=%5B%D7%90%D7%AA%D7%A8%20%D7%9C.%D7%90.%D7%94%5D%20%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A0%D7%9B%D7%A1"><b>רעיון לנכס</b><span>זיהיתם צורך ורוצים לבדוק אם שווה לבנות סביבו</span></a></li>
+      </ul>
+    </section>
   </main>
 
-  <!-- ============ FOOTER ============ -->
-  <footer class="site-footer">
-    <div class="wrap">
-      <div>
-        <!-- TODO: same as header — need final light logo asset for dark background before swapping in assets/logo.svg -->
-        <div class="footer-logo">
-          <span>ל</span><span class="dot dot--turquoise"></span><span>א</span><span class="dot dot--indigo"></span><span>ה</span>
-          <span class="brand-suffix">דיגיטל</span>
-        </div>
-        <div class="footer-tagline">בונים, מפעילים ומשביחים נכסים דיגיטליים מדידים.</div>
-      </div>
-      <div class="footer-links">
-        <a href="#brands">הנכסים שלנו</a>
-        <a href="#what">מה אנחנו עושים</a>
-        <a href="#model">המודל</a>
-        <a href="#contact">יצירת קשר</a>
-      </div>
-      <div class="footer-copy">© 2026 ל.א.ה דיגיטל · כל הזכויות שמורות</div>
-    </div>
+  <footer class="wrap site-footer">
+    <span>© <span id="year">2026</span> ל.א.ה דיגיטל</span>
+    <span>בונים, מפעילים ומשביחים נכסים דיגיטליים מדידים.</span>
   </footer>
-
-  <script>
-    (function () {
-      var toggle = document.getElementById('nav-toggle');
-      if (toggle) {
-        document.querySelectorAll('.mobile-nav a').forEach(function (link) {
-          link.addEventListener('click', function () {
-            toggle.checked = false;
-          });
-        });
-      }
-
-      var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal-on-scroll'));
-      if (!revealEls.length) { return; }
-
-      function revealIfVisible(el) {
-        if (el.classList.contains('is-visible')) { return; }
-        var rect = el.getBoundingClientRect();
-        if (rect.top < window.innerHeight && rect.bottom > 0) {
-          el.classList.add('is-visible');
-        }
-      }
-
-      if ('IntersectionObserver' in window) {
-        var io = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
-              io.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.01, rootMargin: '0px 0px 200px 0px' });
-        revealEls.forEach(function (el) { io.observe(el); });
-      }
-
-      // Safety net: guarantees reveal regardless of scroll speed/method or IO edge cases.
-      var ticking = false;
-      function checkAll() {
-        revealEls.forEach(revealIfVisible);
-        ticking = false;
-      }
-      function onScroll() {
-        if (!ticking) {
-          ticking = true;
-          requestAnimationFrame(checkAll);
-        }
-      }
-      window.addEventListener('scroll', onScroll, { passive: true });
-      window.addEventListener('resize', onScroll);
-      checkAll();
-    })();
-  </script>
 </body>
 </html>

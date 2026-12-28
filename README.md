@@ -4,20 +4,14 @@
 
 ## מה יש כאן
 
-- `index.html` - עמוד נחיתה בעברית, RTL, עם SEO בסיסי.
-- `styles.css` - עיצוב מלא ללא ספריות חיצוניות.
-- `assets/logo.svg` - לוגו טקסטואלי תואם שפה מותגית.
-- `assets/favicon.svg` - אייקון בסיסי לדפדפן.
-- `assets/og-image.svg` - תמונת שיתוף לרשתות.
-- `vercel.json` - כותרות אבטחה בסיסיות.
+- `index.html`, `styles.css`, `script.js` - עמוד הנחיתה (עברית, RTL), בלי שלב build.
+- `assets/` - לוגואים, favicon, צילום של דף הבית של FINZO ותמונת שיתוף.
+- `vercel.json` - כותרות אבטחה. `.vercelignore` - קבצים שלא נפרסים.
 
 ## לפני העלאה לאוויר
 
-ב-`index.html`, החלף:
-
-- `REPLACE_WITH_REAL_EMAIL` במייל אמיתי.
-- `REPLACE_WITH_PHONE` במספר WhatsApp בפורמט בינלאומי, לדוגמה: `972501234567`.
-- אם יש דומיין סופי, הוסף אותו להגדרות ה-Open Graph ולסייטמאפ בעתיד.
+- להוסיף את הדומיין הסופי ל-`og:image` (כתובת מלאה) ול-canonical.
+- אם יש מספר WhatsApp עסקי, להוסיף אותו לאזור יצירת הקשר.
 
 ## העלאה ל-GitHub
 
