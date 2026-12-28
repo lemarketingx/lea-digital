@@ -51,6 +51,9 @@
         <div class="tabs" role="group" aria-label="בחירת נכס לתצוגה" hidden>
           <button type="button" aria-pressed="true" data-show="finzo">FINZO</button>
           <button type="button" aria-pressed="false" data-show="takls">תכל׳ס</button>
+          <button type="button" aria-pressed="false" data-show="crm">ORION CRM</button>
+          <button type="button" aria-pressed="false" data-show="estimate">אומדן מחירים</button>
+          <button type="button" aria-pressed="false" data-show="payments">הוראות תשלום</button>
         </div>
         <div class="panes">
           <div class="pane is-active" data-pane="finzo">
@@ -60,6 +63,18 @@
           <div class="pane" data-pane="takls">
             <a class="desk" href="https://affiliate-product-comparison-websit.vercel.app/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="noopener"><img src="./assets/takls-home.jpg" alt="דף הבית של תכל׳ס במחשב" width="1440" height="900"></a>
             <img class="phone" src="./assets/takls-mobile.jpg" alt="דף הבית של תכל׳ס בטלפון" width="390" height="780">
+          </div>
+          <div class="pane" data-pane="crm">
+            <div class="desk"><img src="./assets/orion-home.jpg" alt="מסך מתוך מערכת ORION CRM, עם נתוני דוגמה" width="1440" height="900" loading="lazy"></div>
+            <img class="phone" src="./assets/orion-mobile.jpg" alt="מערכת ORION CRM בטלפון, עם נתוני דוגמה" width="390" height="780" loading="lazy">
+          </div>
+          <div class="pane" data-pane="estimate">
+            <div class="desk"><img src="./assets/estimate-home.jpg" alt="מסך מתוך מערכת אומדן מחירים, עם נתוני דוגמה" width="1440" height="900" loading="lazy"></div>
+            <img class="phone" src="./assets/estimate-mobile.jpg" alt="מערכת אומדן מחירים בטלפון, עם נתוני דוגמה" width="390" height="780" loading="lazy">
+          </div>
+          <div class="pane" data-pane="payments">
+            <div class="desk"><img src="./assets/payments-home.jpg" alt="מסך מתוך מערכת הוראות תשלום, עם נתוני דוגמה" width="1440" height="900" loading="lazy"></div>
+            <img class="phone" src="./assets/payments-mobile.jpg" alt="מערכת הוראות תשלום בטלפון, עם נתוני דוגמה" width="390" height="780" loading="lazy">
           </div>
         </div>
       </div>
@@ -91,6 +106,7 @@
 
     <section id="systems" class="wrap section" aria-labelledby="systems-title">
       <h2 id="systems-title" class="title reveal">מערכות שבנינו</h2>
+      <p class="lead reveal">הצילומים מהמערכות עצמן, עם נתוני דוגמה בלבד.</p>
 
       <article id="crm" class="product product--crm reveal">
         <div class="product-copy">
@@ -99,18 +115,7 @@
           <p>ניהול לידים ותיקי לקוחות: תור טיפול, שלבי תיק, משימות ותקשורת במקום אחד.</p>
           <a class="btn btn--dark" href="#contact">לשמוע על המערכת</a>
         </div>
-        <figure class="mock">
-          <div class="mock-window" aria-hidden="true">
-            <p class="mock-head">תור טיפול</p>
-            <ul>
-              <li><span>לקוח לדוגמה א׳</span><i></i><b>ליד חדש</b></li>
-              <li><span>לקוח לדוגמה ב׳</span><i></i><b>איסוף מסמכים</b></li>
-              <li><span>לקוח לדוגמה ג׳</span><i></i><b>פגישה נקבעה</b></li>
-              <li><span>לקוח לדוגמה ד׳</span><i></i><b>בטיפול</b></li>
-            </ul>
-          </div>
-          <figcaption>הדמיה עם נתוני דוגמה</figcaption>
-        </figure>
+        <div class="product-shot"><img src="./assets/orion-mobile.jpg" alt="מערכת ORION CRM בטלפון" width="390" height="780" loading="lazy"></div>
       </article>
       <article id="estimate" class="product product--boq product--flip reveal">
         <div class="product-copy">
@@ -119,18 +124,7 @@
           <p>מחירון וכתבי כמויות, סל חישוב ומאגר ספקים, עם ייצוא לאקסל ול־PDF.</p>
           <a class="btn btn--dark" href="#contact">לשמוע על המערכת</a>
         </div>
-        <figure class="mock">
-          <div class="mock-window" aria-hidden="true">
-            <p class="mock-head">סל חישוב</p>
-            <ul>
-              <li><span>צנרת</span><i></i><b>במחירון</b></li>
-              <li><span>חשמל</span><i></i><b>במחירון</b></li>
-              <li><span>מיזוג אוויר</span><i></i><b>ממתין לספק</b></li>
-              <li><span>הנדסה אזרחית</span><i></i><b>במחירון</b></li>
-            </ul>
-          </div>
-          <figcaption>הדמיה עם נתוני דוגמה</figcaption>
-        </figure>
+        <div class="product-shot"><img src="./assets/estimate-mobile.jpg" alt="מערכת אומדן מחירים בטלפון" width="390" height="780" loading="lazy"></div>
       </article>
       <article id="payments" class="product product--pay reveal">
         <div class="product-copy">
@@ -139,18 +133,7 @@
           <p>קליטת הוראת תשלום מ־PDF, מסלול אישורים, ישיבת תשלומים והעברה להנהלת חשבונות.</p>
           <a class="btn btn--dark" href="#contact">לשמוע על המערכת</a>
         </div>
-        <figure class="mock">
-          <div class="mock-window" aria-hidden="true">
-            <p class="mock-head">הוראות תשלום</p>
-            <ul>
-              <li><span>ספק לדוגמה א׳</span><i></i><b>אישור מנהל</b></li>
-              <li><span>ספק לדוגמה ב׳</span><i></i><b>בדיקת רכש</b></li>
-              <li><span>ספק לדוגמה ג׳</span><i></i><b>בישיבה</b></li>
-              <li><span>ספק לדוגמה ד׳</span><i></i><b>שולם</b></li>
-            </ul>
-          </div>
-          <figcaption>הדמיה עם נתוני דוגמה</figcaption>
-        </figure>
+        <div class="product-shot"><img src="./assets/payments-mobile.jpg" alt="מערכת הוראות תשלום בטלפון" width="390" height="780" loading="lazy"></div>
       </article>
     </section>
 
