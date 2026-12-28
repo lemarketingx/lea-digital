@@ -12,11 +12,11 @@
   <!-- Social networks need an absolute image URL: prefix the final domain once it is set. -->
   <meta property="og:image" content="/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#0e1214">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
   <script>document.documentElement.classList.add('js');</script>
   <script src="./script.js" defer></script>
@@ -26,123 +26,111 @@
 
   <header class="site-header">
     <div class="wrap header-row">
-      <a href="#top" class="logo" aria-label="ל.א.ה דיגיטל, לראש העמוד">ל.א.ה<span>דיגיטל</span></a>
+      <a href="#top" class="logo" aria-label="ל.א.ה דיגיטל, לראש העמוד">ל.א.ה <span>דיגיטל</span></a>
       <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">תפריט</button>
       <nav id="nav" class="nav" aria-label="ניווט ראשי">
         <a href="#assets">הנכסים</a>
-        <a href="#method">הגישה</a>
-        <a href="#contact" class="nav-cta">יצירת קשר</a>
+        <a href="#method">איך זה עובד</a>
+        <a href="#faq">שאלות</a>
+        <a href="#contact" class="btn btn--dark btn--small">דברו איתנו</a>
       </nav>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
-    <section id="top" class="wrap hero">
-      <div class="hero-copy">
-        <h1>בונים נכסים דיגיטליים.<br><em>ומחזיקים בהם.</em></h1>
-        <p>ל.א.ה דיגיטל היא לא עוד בונה אתרים. אנחנו מקימים נכסים משלנו, מפעילים אותם ומשביחים אותם לאורך זמן.</p>
+    <section id="top" class="hero wrap">
+      <h1>בונים נכסים דיגיטליים.<br>ומחזיקים בהם.</h1>
+      <p>ל.א.ה דיגיטל היא לא עוד בונה אתרים. אנחנו מקימים מוצרים משלנו, מפעילים אותם ומשביחים אותם לאורך זמן.</p>
+      <div class="actions">
+        <a href="#assets" class="btn btn--dark">לנכסים שלנו</a>
+        <a href="#contact" class="btn btn--line">דברו איתנו</a>
+      </div>
+
+      <div class="stage" data-theme="finzo">
+        <div class="tabs" role="group" aria-label="בחירת נכס לתצוגה" hidden>
+          <button type="button" aria-pressed="true" data-show="finzo">FINZO</button>
+          <button type="button" aria-pressed="false" data-show="takls">תכל׳ס</button>
+        </div>
+        <div class="panes">
+          <div class="pane is-active" data-pane="finzo">
+            <a class="desk" href="https://www.finzo.co.il/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="noopener"><img src="./assets/finzo-home.jpg" alt="דף הבית של FINZO במחשב" width="1440" height="900"></a>
+            <img class="phone" src="./assets/finzo-mobile.jpg" alt="דף הבית של FINZO בטלפון" width="390" height="780">
+          </div>
+          <div class="pane" data-pane="takls">
+            <a class="desk" href="https://affiliate-product-comparison-websit.vercel.app/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="noopener"><img src="./assets/takls-home.jpg" alt="דף הבית של תכל׳ס במחשב" width="1440" height="900"></a>
+            <img class="phone" src="./assets/takls-mobile.jpg" alt="דף הבית של תכל׳ס בטלפון" width="390" height="780">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="assets" class="wrap section" aria-labelledby="assets-title">
+      <h2 id="assets-title" class="title reveal">התיק שלנו</h2>
+
+      <article id="finzo" class="product product--finzo reveal">
+        <div class="product-copy">
+          <p class="badge">באוויר</p>
+          <h3 dir="ltr">FINZO</h3>
+          <p>מחשבונים ומדריכים חינמיים בעברית למשכנתא, קניית דירה, חובות, תקציב וחיסכון. בלי הרשמה.</p>
+          <a class="btn btn--dark" href="https://www.finzo.co.il/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=assets" target="_blank" rel="noopener">לאתר FINZO</a>
+        </div>
+        <div class="product-shot"><img src="./assets/finzo-mobile.jpg" alt="FINZO בטלפון" width="390" height="780" loading="lazy"></div>
+      </article>
+
+      <article id="takls" class="product product--takls product--flip reveal">
+        <div class="product-copy">
+          <p class="badge">באוויר</p>
+          <h3>תכל׳ס</h3>
+          <p>מה לקנות, מה מתאים ואם זה שווה את זה: מוצרים מחנויות בישראל ומחו״ל, עם מועד עדכון המחיר והערכת מסי יבוא.</p>
+          <a class="btn btn--dark" href="https://affiliate-product-comparison-websit.vercel.app/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=assets" target="_blank" rel="noopener">לאתר תכל׳ס</a>
+        </div>
+        <div class="product-shot"><img src="./assets/takls-mobile.jpg" alt="תכל׳ס בטלפון" width="390" height="780" loading="lazy"></div>
+      </article>
+
+      <article id="boq" class="product product--boq reveal">
+        <div class="product-copy">
+          <p class="badge">בפיתוח</p>
+          <h3 dir="ltr">BOQ Pro</h3>
+          <p>מערכת לחברות הנדסה.</p>
+          <a class="btn btn--dark" href="#contact">עניין במערכת</a>
+        </div>
+        <ul class="chips"><li>תמחור כתבי כמויות</li><li>השוואת הצעות</li><li>מאגר ספקים</li></ul>
+      </article>
+    </section>
+
+    <section id="method" class="wrap section" aria-labelledby="method-title">
+      <h2 id="method-title" class="title reveal">איך נכס מקבל עוד השקעה</h2>
+      <ol class="steps reveal">
+        <li><h3>צורך ברור</h3><p>יש קהל עם בעיה אמיתית, לא רק רעיון שנשמע מעניין.</p></li>
+        <li><h3>אפשר למדוד</h3><p>פניות, שימוש, איכות לידים או עניין עסקי.</p></li>
+        <li><h3>תפעול פשוט</h3><p>לא תלוי בעבודה ידנית כבדה כדי להמשיך לפעול.</p></li>
+        <li><h3>שווי עתידי</h3><p>אפשר להחזיק, להשביח, לשתף פעולה או למכור.</p></li>
+      </ol>
+    </section>
+
+    <section id="faq" class="wrap section faq" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="title reveal">שאלות שכדאי לשאול</h2>
+      <div class="reveal">
+        <details><summary>אתם בונים אתרים ללקוחות?</summary><p>לא. אנחנו בונים נכסים דיגיטליים משלנו ומפעילים אותם.</p></details>
+        <details><summary>מה זה נכס דיגיטלי?</summary><p>אתר, מחשבון או מערכת שפותרים צורך ברור, אפשר למדוד את השימוש בהם, ויש להם ערך לאורך זמן.</p></details>
+        <details><summary>אפשר לשתף פעולה, להשקיע או לקנות?</summary><p>אפשר לפנות בכל אחד מהשלושה. נדבר על הנכס הרלוונטי ונבדוק אם זה מתאים.</p></details>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap section" aria-labelledby="contact-title">
+      <div class="cta reveal">
+        <h2 id="contact-title">בואו נדבר על נכס</h2>
+        <p>בחרו נושא והמייל ייפתח עם כותרת מוכנה.</p>
         <div class="actions">
-          <a href="#assets" class="btn btn--primary">לתיק הנכסים</a>
-          <a href="#contact" class="btn btn--line">לשיחה איתנו</a>
+          <a class="btn btn--white" href="mailto:lemarketingx@gmail.com?subject=%5B%D7%90%D7%AA%D7%A8%20%D7%9C.%D7%90.%D7%94%5D%20%D7%A9%D7%99%D7%AA%D7%95%D7%A3%20%D7%A4%D7%A2%D7%95%D7%9C%D7%94">שיתוף פעולה</a>
+          <a class="btn btn--white" href="mailto:lemarketingx@gmail.com?subject=%5B%D7%90%D7%AA%D7%A8%20%D7%9C.%D7%90.%D7%94%5D%20%D7%A8%D7%9B%D7%99%D7%A9%D7%AA%20%D7%A0%D7%9B%D7%A1">רכישה או השקעה</a>
+          <a class="btn btn--white" href="mailto:lemarketingx@gmail.com?subject=%5B%D7%90%D7%AA%D7%A8%20%D7%9C.%D7%90.%D7%94%5D%20%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A0%D7%9B%D7%A1">הנכס הבא</a>
         </div>
-      </div>
-      <nav class="tree" aria-label="מבנה הבעלות">
-        <p class="tree-root">ל.א.ה דיגיטל</p>
-        <ul>
-          <li><a href="#finzo"><b dir="ltr">FINZO</b><span>באוויר</span></a></li>
-          <li><a href="#takls"><b>תכל׳ס</b><span>באוויר</span></a></li>
-          <li><a href="#boq"><b dir="ltr">BOQ Pro</b><span>בפיתוח</span></a></li>
-          <li><a href="#contact"><b>הנכס הבא</b><span>פתוח לשותפים</span></a></li>
-        </ul>
-      </nav>
-    </section>
-
-    <section id="assets" aria-label="תיק הנכסים">
-      <article id="finzo" class="plate">
-        <div class="wrap">
-          <div class="plate-head reveal">
-            <h2 dir="ltr">FINZO</h2>
-            <div>
-              <p>מחשבונים ומדריכים חינמיים בעברית למשכנתא, קניית דירה, חובות, תקציב וחיסכון. בלי הרשמה.</p>
-              <a class="text-link" href="https://www.finzo.co.il/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=assets" target="_blank" rel="noopener">לאתר FINZO <span aria-hidden="true">←</span></a>
-            </div>
-          </div>
-          <div class="screens reveal">
-            <a class="screen-desktop" href="https://www.finzo.co.il/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=screens" target="_blank" rel="noopener">
-              <img src="./assets/finzo-home.jpg" alt="דף הבית של FINZO במחשב" width="1440" height="900">
-            </a>
-            <img class="screen-phone" src="./assets/finzo-mobile.jpg" alt="דף הבית של FINZO בטלפון" width="390" height="780" loading="lazy">
-          </div>
-        </div>
-      </article>
-
-      <article id="takls" class="plate">
-        <div class="wrap">
-          <div class="plate-head reveal">
-            <h2>תכל׳ס</h2>
-            <div>
-              <p>מה לקנות, מה מתאים ואם זה שווה את זה: מוצרים מחנויות בישראל ומחו״ל, עם מועד עדכון המחיר והערכת מסי יבוא.</p>
-              <a class="text-link" href="https://affiliate-product-comparison-websit.vercel.app/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=assets" target="_blank" rel="noopener">לאתר תכל׳ס <span aria-hidden="true">←</span></a>
-            </div>
-          </div>
-          <div class="screens reveal">
-            <a class="screen-desktop" href="https://affiliate-product-comparison-websit.vercel.app/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=screens" target="_blank" rel="noopener">
-              <img src="./assets/takls-home.jpg" alt="דף הבית של תכל׳ס במחשב" width="1440" height="900" loading="lazy">
-            </a>
-            <img class="screen-phone" src="./assets/takls-mobile.jpg" alt="דף הבית של תכל׳ס בטלפון" width="390" height="780" loading="lazy">
-          </div>
-        </div>
-      </article>
-
-      <article id="boq" class="plate">
-        <div class="wrap">
-          <div class="plate-head reveal">
-            <h2 dir="ltr">BOQ Pro</h2>
-            <div>
-              <p>מערכת לחברות הנדסה, בפיתוח.</p>
-              <a class="text-link" href="#contact">עניין במערכת? כתבו לנו <span aria-hidden="true">←</span></a>
-            </div>
-          </div>
-          <ul class="features reveal">
-            <li>תמחור כתבי כמויות</li>
-            <li>השוואת הצעות</li>
-            <li>מאגר ספקים</li>
-          </ul>
-        </div>
-      </article>
-    </section>
-
-    <section id="method" class="ivory" aria-labelledby="method-title">
-      <div class="wrap split">
-        <div class="reveal">
-          <h2 id="method-title">על מה אנחנו שמים כסף</h2>
-          <p>נכס מקבל עוד זמן והשקעה רק כשהוא עומד בארבעה תנאים.</p>
-        </div>
-        <dl class="criteria reveal">
-          <div><dt>צורך ברור</dt><dd>יש קהל עם בעיה אמיתית, לא רק רעיון שנשמע מעניין.</dd></div>
-          <div><dt>אפשר למדוד</dt><dd>פניות, שימוש, איכות לידים או עניין עסקי.</dd></div>
-          <div><dt>תפעול פשוט</dt><dd>לא תלוי בעבודה ידנית כבדה כדי להמשיך לפעול.</dd></div>
-          <div><dt>שווי עתידי</dt><dd>אפשר להחזיק, להשביח, לשתף פעולה או למכור.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section id="contact" class="wrap contact" aria-labelledby="contact-title">
-      <div class="split">
-        <div class="reveal">
-          <h2 id="contact-title">בואו נדבר על נכס</h2>
-          <p>בחרו נושא והמייל ייפתח עם כותרת מוכנה.</p>
-          <p class="email-row">
-            <span dir="ltr">lemarketingx@gmail.com</span>
-            <button type="button" class="copy-btn" data-copy="lemarketingx@gmail.com" hidden>העתקה</button>
-          </p>
-          <p class="sr-only" role="status" id="copy-status"></p>
-        </div>
-        <ul class="paths reveal">
-          <li><a href="mailto:lemarketingx@gmail.com?subject=%5B%D7%90%D7%AA%D7%A8%20%D7%9C.%D7%90.%D7%94%5D%20%D7%A9%D7%99%D7%AA%D7%95%D7%A3%20%D7%A4%D7%A2%D7%95%D7%9C%D7%94"><b>שיתוף פעולה</b><span>יש לכם קהל, ידע או יכולת שמתחברים לאחד הנכסים</span></a></li>
-          <li><a href="mailto:lemarketingx@gmail.com?subject=%5B%D7%90%D7%AA%D7%A8%20%D7%9C.%D7%90.%D7%94%5D%20%D7%A8%D7%9B%D7%99%D7%A9%D7%AA%20%D7%A0%D7%9B%D7%A1"><b>רכישה או השקעה</b><span>מעניין אתכם נכס מהתיק</span></a></li>
-          <li><a href="mailto:lemarketingx@gmail.com?subject=%5B%D7%90%D7%AA%D7%A8%20%D7%9C.%D7%90.%D7%94%5D%20%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A0%D7%9B%D7%A1"><b>הנכס הבא</b><span>זיהיתם צורך ורוצים להיות שותפים בנכס</span></a></li>
-        </ul>
+        <p class="email-row">
+          <span dir="ltr">lemarketingx@gmail.com</span>
+          <button type="button" class="copy-btn" data-copy="lemarketingx@gmail.com" hidden>העתקה</button>
+        </p>
+        <p class="sr-only" role="status" id="copy-status"></p>
       </div>
     </section>
   </main>

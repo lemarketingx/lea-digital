@@ -14,6 +14,29 @@
     if (e.key === 'Escape' && nav.classList.contains('is-open')) { setMenu(false); btn.focus(); }
   });
 
+  var tabs = document.querySelector('.tabs');
+  if (tabs) {
+    var stage = document.querySelector('.stage');
+    var panes = stage.querySelectorAll('.pane');
+    var show = function (name) {
+      stage.dataset.theme = name;
+      panes.forEach(function (p) {
+        var on = p.dataset.pane === name;
+        p.classList.toggle('is-active', on);
+        p.inert = !on;
+      });
+      tabs.querySelectorAll('button').forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.dataset.show === name));
+      });
+    };
+    tabs.hidden = false;
+    show('finzo');
+    tabs.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (b) show(b.dataset.show);
+    });
+  }
+
   var copy = document.querySelector('.copy-btn');
   if (copy && navigator.clipboard) {
     var status = document.getElementById('copy-status');
