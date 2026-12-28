@@ -57,6 +57,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .tree li::after { content: ""; position: absolute; top: 57px; right: 0; width: 36px; height: 1px; background: var(--gold); transform-origin: right; animation: grow-x 400ms var(--ease-out) both; }
 .tree li:nth-child(2)::before, .tree li:nth-child(2)::after { animation-delay: 150ms; }
 .tree li:nth-child(3)::before, .tree li:nth-child(3)::after { animation-delay: 300ms; }
+.tree li:nth-child(4)::before, .tree li:nth-child(4)::after { animation-delay: 450ms; }
 .tree a { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 78px; padding: 0 22px; background: var(--raise); border: 1px solid var(--hair); transition: transform 160ms var(--ease-out), border-color 160ms ease; }
 .tree b { font-family: var(--serif); font-weight: 400; font-size: 1.5rem; }
 .tree span { font-size: 0.9375rem; color: var(--gold); }
