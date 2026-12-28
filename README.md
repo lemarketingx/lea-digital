@@ -5,7 +5,7 @@
 ## מה יש כאן
 
 - `index.html`, `styles.css`, `script.js` - עמוד הנחיתה (עברית, RTL), בלי שלב build.
-- `assets/` - לוגואים, favicon, צילומי דף הבית של FINZO, תכל׳ס ודפדף ותמונת שיתוף.
+- `assets/` - לוגואים, favicon, צילומי דף הבית של FINZO ותכל׳ס ותמונת שיתוף.
 - `vercel.json` - כותרות אבטחה. `.vercelignore` - קבצים שלא נפרסים.
 
 ## לפני העלאה לאוויר

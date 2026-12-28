@@ -6,7 +6,8 @@
   --finzo: #ebe4ff;
   --takls: #fcead6;
   --boq: #dcefe7;
-  --dafdef: #dfe7fb;
+  --crm: #dfe7fb;
+  --pay: #f1f0e8;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 }
 *, *::before, *::after { box-sizing: border-box; }
@@ -49,7 +50,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 .stage { margin-top: 64px; padding: 24px 24px 0; border-radius: 40px; background: var(--finzo); overflow: hidden; transition: background-color 250ms ease; }
 .stage[data-theme="takls"] { background: var(--takls); }
-.stage[data-theme="dafdef"] { background: var(--dafdef); }
 .tabs { display: inline-flex; gap: 4px; padding: 6px; border-radius: 999px; background: #fff; }
 .tabs[hidden] { display: none; }
 .tabs button { min-width: 112px; min-height: 44px; border: 0; border-radius: 999px; background: none; font-weight: 700; transition: background-color 160ms ease, color 160ms ease, transform 160ms var(--ease-out); }
@@ -68,7 +68,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .product { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; min-height: 560px; margin-top: 24px; padding: 0 64px; border-radius: 40px; overflow: hidden; }
 .product--finzo { background: var(--finzo); }
 .product--takls { background: var(--takls); }
-.product--dafdef { background: var(--dafdef); }
+.product--crm { background: var(--crm); }
+.product--boq { background: var(--boq); }
+.product--pay { background: var(--pay); }
 .product-copy { align-self: center; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; padding-block: 56px; }
 .product-copy > p:not(.badge) { max-width: 26em; font-size: 1.25rem; }
 .product h3 { font-size: clamp(3rem, 6vw, 5.25rem); }
@@ -76,14 +78,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .product-shot { align-self: end; justify-self: center; width: min(100%, 300px); height: 500px; overflow: hidden; border: 10px solid var(--ink); border-bottom: 0; border-radius: 44px 44px 0 0; background: #fff; }
 .product-shot img { width: 100%; transition: transform 250ms var(--ease-out); }
 .product--flip .product-copy { order: 2; }
-.lead { max-width: 34em; margin: -16px auto 32px; text-align: center; color: var(--soft); font-size: 1.125rem; }
-.systems { display: grid; grid-template-columns: 1.25fr 1fr; gap: 24px; }
-.system { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; padding: 40px; border-radius: 32px; background: var(--mist); }
-.system--main { grid-row: span 2; justify-content: center; background: var(--boq); }
-.system h3 { font-size: clamp(1.6rem, 2.6vw, 2.25rem); line-height: 1.15; }
-.system--main h3 { font-size: clamp(2.75rem, 5vw, 4.25rem); }
-.chips { display: flex; flex-wrap: wrap; gap: 10px; }
-.chips li { padding: 10px 18px; border-radius: 99px; background: #fff; font-weight: 700; }
+.mock { align-self: center; min-width: 0; margin: 0; padding-block: 48px; }
+.mock-window { padding: 24px; border-radius: 24px; background: #fff; box-shadow: 0 30px 60px -40px rgba(17, 18, 19, 0.45); }
+.mock-head { margin-bottom: 8px; font-size: 1.25rem; font-weight: 800; }
+.mock li { display: flex; align-items: center; gap: 12px; padding-block: 14px; border-top: 1px solid var(--line); }
+.mock i { flex: 1; max-width: 72px; height: 8px; margin-inline-start: auto; border-radius: 99px; background: var(--mist); }
+.mock b { padding: 4px 12px; border-radius: 99px; background: var(--mist); font-size: 0.875rem; font-weight: 700; white-space: nowrap; }
+.mock figcaption { margin-top: 12px; text-align: center; color: var(--soft); font-size: 0.875rem; }
+#systems .product { min-height: 460px; }
+#systems h3 { font-size: clamp(2.25rem, 4.4vw, 3.75rem); line-height: 1.1; }
 
 .steps { counter-reset: step; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
 .steps li { counter-increment: step; padding-top: 24px; border-top: 3px solid var(--ink); }
@@ -124,8 +127,8 @@ details p { padding-bottom: 28px; color: var(--soft); }
   .product--flip .product-copy { order: 0; }
   .product-copy { padding-block: 40px 32px; }
   .product-shot { height: 380px; width: min(100%, 260px); }
-  .systems { grid-template-columns: minmax(0, 1fr); }
-  .system--main { grid-row: auto; }
+  #systems .product { min-height: 0; }
+  .mock { padding-block: 0 32px; }
   .steps { grid-template-columns: 1fr 1fr; }
   .section { padding-top: 96px; }
 }
@@ -140,7 +143,7 @@ details p { padding-bottom: 28px; color: var(--soft); }
   .hero .actions .btn, .cta .btn { flex: 1 1 100%; }
   .stage { margin-top: 40px; padding: 16px 16px 0; border-radius: 28px; }
   .product, .cta { border-radius: 28px; }
-  .system { padding: 28px 24px; border-radius: 24px; }
+  .mock-window { padding: 18px 16px; }
   .steps { grid-template-columns: minmax(0, 1fr); }
   .phone { bottom: -16px; width: 30%; }
   html:not(.js) .site-header { position: static; }
