@@ -1,226 +1,227 @@
 <!doctype html>
 <html lang="he" dir="rtl">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ל.א.ה דיגיטל | בונים נכסים דיגיטליים</title>
-    <meta
-      name="description"
-      content="ל.א.ה דיגיטל בונה ומפתחת נכסים דיגיטליים: פלטפורמות, מחשבונים ומערכות שמטרתם לייצר לידים, הכנסה, דאטה ושווי עתידי."
-    />
-    <meta property="og:title" content="ל.א.ה דיגיטל | בונים נכסים דיגיטליים" />
-    <meta
-      property="og:description"
-      content="פיתוח נכסים דיגיטליים רזים, מדידים וברורים עסקית: פלטפורמות, מחשבונים ומערכות שמייצרות ערך."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="/assets/og-image.svg" />
-    <meta name="theme-color" content="#070a12" />
-    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="/styles.css" />
-  </head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ל.א.ה דיגיטל | בונים נכסים דיגיטליים ומחזיקים בהם</title>
+  <meta name="description" content="ל.א.ה דיגיטל בונה ומפעילה נכסים דיגיטליים: FINZO למחשבונים ומדריכים פיננסיים, תכל׳ס להשוואת מוצרים, ומערכות לניהול לקוחות, אומדן מחירים והוראות תשלום.">
+  <meta property="og:title" content="ל.א.ה דיגיטל | בונים נכסים דיגיטליים ומחזיקים בהם">
+  <meta property="og:description" content="לא עוד בונה אתרים. נכסים משלנו, בהפעלה שלנו.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <!-- Social networks need an absolute image URL: prefix the final domain once it is set. -->
+  <meta property="og:image" content="/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">דלג לתוכן הראשי</a>
 
-  <body>
-    <header class="site-header" aria-label="סרגל ניווט ראשי">
-      <div class="header-shell">
-      <a class="brand" href="#top" aria-label="ל.א.ה דיגיטל">
-        <img src="/assets/logo.svg" alt="ל.א.ה דיגיטל" width="148" height="52" />
-      </a>
-
-      <nav class="nav" aria-label="ניווט באתר">
-        <a href="#why">למה זה קיים</a>
-        <a href="#assets">נכסים</a>
-        <a href="#method">שיטה</a>
-        <a href="#contact" class="nav-cta">יצירת קשר</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a href="#top" class="logo" aria-label="ל.א.ה דיגיטל, לראש העמוד">ל.א.ה <span>דיגיטל</span></a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">תפריט</button>
+      <nav id="nav" class="nav" aria-label="ניווט ראשי">
+        <a href="#assets">הנכסים</a>
+        <a href="#systems">מערכות</a>
+        <a href="#method">איך זה עובד</a>
+        <a href="#faq">שאלות</a>
+        <a href="#contact" class="btn btn--dark btn--small">דברו איתנו</a>
       </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="top" class="hero wrap">
+      <h1>בונים נכסים דיגיטליים.<br>ומחזיקים בהם.</h1>
+      <p>ל.א.ה דיגיטל היא לא עוד בונה אתרים. אנחנו מקימים מוצרים משלנו, מפעילים אותם ומשביחים אותם לאורך זמן.</p>
+      <div class="actions">
+        <a href="#assets" class="btn btn--dark">לנכסים שלנו</a>
+        <a href="#contact" class="btn btn--line">דברו איתנו</a>
       </div>
-    </header>
 
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-backdrop" aria-hidden="true"></div>
-
-        <div class="hero-shell">
-          <div class="brand-stage" aria-label="ל.א.ה דיגיטל">
-            <img src="/assets/logo-mark.svg" alt="ל.א.ה דיגיטל" width="760" height="260" />
+      <div class="stage" data-theme="finzo">
+        <div class="tabs" role="group" aria-label="בחירת נכס לתצוגה" hidden>
+          <button type="button" aria-pressed="true" data-show="finzo">FINZO</button>
+          <button type="button" aria-pressed="false" data-show="takls">תכל׳ס</button>
+          <button type="button" aria-pressed="false" data-show="crm">ORION CRM</button>
+          <button type="button" aria-pressed="false" data-show="estimate">אומדן מחירים</button>
+          <button type="button" aria-pressed="false" data-show="payments">הוראות תשלום</button>
+        </div>
+        <div class="panes">
+          <div class="pane is-active" data-pane="finzo">
+            <a class="desk" href="https://www.finzo.co.il/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="noopener"><img src="./assets/finzo-home.jpg" alt="דף הבית של FINZO במחשב" width="1440" height="900"></a>
+            <img class="phone" src="./assets/finzo-mobile.jpg" alt="דף הבית של FINZO בטלפון" width="390" height="780">
           </div>
-
-          <div class="hero-copy">
-            <p class="eyebrow">סטודיו נכסים דיגיטליים</p>
-            <h1 id="hero-title">בונים רעיונות דיגיטליים שהופכים לנכסים.</h1>
-            <p>
-              ל.א.ה דיגיטל מפתחת פלטפורמות, מחשבונים ומערכות שמטרתם לייצר ביקוש,
-              לידים, הכנסה, דאטה ושווי עסקי שאפשר למדוד.
-            </p>
-
-            <div class="hero-actions" aria-label="פעולות מרכזיות">
-              <a class="button primary" href="#contact">בדיקת שיתוף פעולה</a>
-              <a class="button ghost" href="#assets">הנכסים שלנו</a>
-            </div>
+          <div class="pane" data-pane="takls">
+            <a class="desk" href="https://affiliate-product-comparison-websit.vercel.app/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="noopener"><img src="./assets/takls-home.jpg" alt="דף הבית של תכל׳ס במחשב" width="1440" height="900"></a>
+            <img class="phone" src="./assets/takls-mobile.jpg" alt="דף הבית של תכל׳ס בטלפון" width="390" height="780">
+          </div>
+          <div class="pane" data-pane="crm">
+            <div class="desk"><img src="./assets/orion-home.jpg" alt="מסך מתוך מערכת ORION CRM, עם נתוני דוגמה" width="1440" height="900" loading="lazy"></div>
+            <img class="phone" src="./assets/orion-mobile.jpg" alt="מערכת ORION CRM בטלפון, עם נתוני דוגמה" width="390" height="780" loading="lazy">
+          </div>
+          <div class="pane" data-pane="estimate">
+            <div class="desk"><img src="./assets/estimate-home.jpg" alt="מסך מתוך מערכת אומדן מחירים, עם נתוני דוגמה" width="1440" height="900" loading="lazy"></div>
+            <img class="phone" src="./assets/estimate-mobile.jpg" alt="מערכת אומדן מחירים בטלפון, עם נתוני דוגמה" width="390" height="780" loading="lazy">
+          </div>
+          <div class="pane" data-pane="payments">
+            <div class="desk"><img src="./assets/payments-home.jpg" alt="מסך מתוך מערכת הוראות תשלום, עם נתוני דוגמה" width="1440" height="900" loading="lazy"></div>
+            <img class="phone" src="./assets/payments-mobile.jpg" alt="מערכת הוראות תשלום בטלפון, עם נתוני דוגמה" width="390" height="780" loading="lazy">
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="why" class="section light-section" aria-labelledby="why-title">
-        <div class="section-shell split">
-          <div class="section-title">
-            <p class="eyebrow">למה זה קיים</p>
-            <h2 id="why-title">לא עוד אתר יפה. נכס עסקי עם תפקיד ברור.</h2>
-          </div>
-          <div class="text-panel">
-            <p>
-              רוב המיזמים הדיגיטליים נתקעים בשלב שבו הכול נראה מרשים, אבל אין מדידה,
-              אין ביקוש מוכח ואין דרך ברורה להפוך את העבודה לשווי. ל.א.ה דיגיטל נבנית
-              הפוך: קודם מטרה עסקית, אחר כך מוצר.
-            </p>
-            <div class="mini-grid">
-              <article>
-                <strong>01</strong>
-                <span>מגדירים יעד עסקי לפני עיצוב וקוד.</span>
-              </article>
-              <article>
-                <strong>02</strong>
-                <span>בונים גרסה רזה שאפשר להוציא לשוק.</span>
-              </article>
-              <article>
-                <strong>03</strong>
-                <span>מודדים ביקוש ומחליטים לפי נתונים.</span>
-              </article>
-            </div>
-          </div>
+    <section id="assets" class="wrap section" aria-labelledby="assets-title">
+      <h2 id="assets-title" class="title reveal">התיק שלנו</h2>
+
+      <article id="finzo" class="product product--finzo reveal">
+        <div class="product-copy">
+          <p class="badge">באוויר</p>
+          <h3 dir="ltr">FINZO</h3>
+          <p>עושים סדר בכסף של משק הבית.</p>
+          <dl class="about">
+            <dt>למי</dt><dd>משפחות שמתמודדות עם משכנתא, קניית דירה, חובות או תקציב.</dd>
+            <dt>הבעיה</dt><dd>קשה לדעת איפה עומדים ומה הצעד הבא.</dd>
+          </dl>
+          <ul class="features">
+            <li>המצפן הכלכלי: חמישה מספרים ותמונה של מה שנשאר בסוף החודש</li>
+            <li>מחשבונים למשכנתא, דירה, הלוואות, תקציב ופנסיה</li>
+            <li>מדריכים בעברית, בלי הרשמה</li>
+          </ul>
+          <a class="btn btn--dark" href="https://www.finzo.co.il/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=assets" target="_blank" rel="noopener">לאתר FINZO</a>
         </div>
-      </section>
+        <div class="product-shot"><img src="./assets/finzo-mobile.jpg" alt="FINZO בטלפון" width="390" height="780" loading="lazy"></div>
+      </article>
 
-      <section id="assets" class="section assets-section" aria-labelledby="assets-title">
-        <div class="section-shell">
-          <div class="section-head center">
-            <p class="eyebrow">הנכסים שלנו</p>
-            <h2 id="assets-title">פורטפוליו קטן, חד וממוקד הכנסה.</h2>
-            <p>
-              כל נכס נבחן לפי צורך אמיתי, יכולת מדידה, פוטנציאל הכנסה ושווי עתידי.
-              בלי הבטחות ריקות. בלי רעש. רק נכסים שאפשר לבנות, לבדוק ולשפר.
-            </p>
-          </div>
-
-          <div class="asset-showcase">
-            <article class="flagship-card">
-              <div class="flagship-content">
-                <span class="pill">נכס דגל</span>
-                <h3>FINZO</h3>
-                <p>
-                  פלטפורמה בתחום המשכנתאות שמחברת בין משתמשים ליועצי משכנתאות,
-                  עם מחשבון, תהליך לידים וכלים דיגיטליים שמיועדים למדידה ושיפור.
-                </p>
-                <a class="button primary" href="https://www.finzo.co.il" target="_blank" rel="noopener">מעבר ל־FINZO</a>
-
-                <dl class="asset-facts" aria-label="פרטי נכס FINZO">
-                <div>
-                  <dt>תחום</dt>
-                  <dd>משכנתאות</dd>
-                </div>
-                <div>
-                  <dt>סוג נכס</dt>
-                  <dd>פלטפורמה וכלים דיגיטליים</dd>
-                </div>
-                <div>
-                  <dt>מיקוד</dt>
-                  <dd>לידים, דאטה ושימושיות</dd>
-                </div>
-                </dl>
-              </div>
-
-              <div class="asset-visual" aria-label="אזור לוגו FINZO">
-              <div class="finzo-placeholder">
-                <span aria-hidden="true">⌁</span>
-                <p>כאן יוצג לוגו FINZO</p>
-              </div>
-              </div>
-            </article>
-
-            <article class="future-card">
-              <span class="pill muted">בפיתוח עתידי</span>
-              <h3>נכסים נוספים</h3>
-              <p>
-                מחשבונים, אתרי נישה, מערכות תוכן ופלטפורמות קטנות שייבחנו לפי
-                פוטנציאל עסקי ולא לפי התלהבות רגעית.
-              </p>
-            </article>
-          </div>
+      <article id="takls" class="product product--takls product--flip reveal">
+        <div class="product-copy">
+          <p class="badge">באוויר</p>
+          <h3>תכל׳ס</h3>
+          <p>מה לקנות, מה מתאים ואם זה שווה את זה.</p>
+          <dl class="about">
+            <dt>למי</dt><dd>מי שקונה מוצר לבית או לרכב ולא בטוח מה מתאים.</dd>
+            <dt>הבעיה</dt><dd>קשה לבדוק התאמה, מחיר ומה חסר בקופסה.</dd>
+          </dl>
+          <ul class="features">
+            <li>תכנון קנייה לפי מה שרוצים להשיג</li>
+            <li>בדיקת מוצר והתאמת חלפים לדגם</li>
+            <li>מחירים עם מועד עדכון, מחנויות בישראל ומחו״ל</li>
+          </ul>
+          <a class="btn btn--dark" href="https://affiliate-product-comparison-websit.vercel.app/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=assets" target="_blank" rel="noopener">לאתר תכל׳ס</a>
         </div>
-      </section>
+        <div class="product-shot"><img src="./assets/takls-mobile.jpg" alt="תכל׳ס בטלפון" width="390" height="780" loading="lazy"></div>
+      </article>
+    </section>
 
-      <section id="method" class="section dark-section" aria-labelledby="method-title">
-        <div class="section-shell">
-          <div class="section-head">
-            <p class="eyebrow">שיטת העבודה</p>
-            <h2 id="method-title">מחשבה עסקית, בנייה רזה, החלטה קרה.</h2>
-            <p>
-              נכס דיגיטלי טוב לא נמדד בכמות המסכים שלו. הוא נמדד ביכולת להוכיח שיש
-              ביקוש, שימוש וערך שאפשר להגדיל.
-            </p>
-          </div>
+    <section id="systems" class="wrap section" aria-labelledby="systems-title">
+      <h2 id="systems-title" class="title reveal">מערכות שבנינו</h2>
+      <p class="lead reveal">הצילומים מהמערכות עצמן, עם נתוני דוגמה בלבד.</p>
 
-          <ol class="process">
-            <li>
-              <span>בדיקת כדאיות</span>
-              <p>מגדירים שוק, משתמש, כאב, הצעת ערך וסימן ביקוש ראשוני.</p>
-            </li>
-            <li>
-              <span>גרסה ראשונה</span>
-              <p>בונים מוצר קטן ונקי שמספיק כדי לבדוק תגובה אמיתית.</p>
-            </li>
-            <li>
-              <span>מדידה ושיפור</span>
-              <p>בודקים פניות, הרשמות, שימוש, איכות דאטה ועלות הגעה למשתמש.</p>
-            </li>
-            <li>
-              <span>החלטה עסקית</span>
-              <p>ממשיכים, משפרים, משנים כיוון או סוגרים לפי הנתונים.</p>
-            </li>
-          </ol>
+      <article id="crm" class="product product--crm reveal">
+        <div class="product-copy">
+          <p class="badge">הדגמה</p>
+          <h3 dir="ltr">ORION CRM</h3>
+          <p>מערכת לניהול לידים ותיקי לקוחות.</p>
+          <dl class="about">
+            <dt>למי</dt><dd>יועצי משכנתאות וצוות המשרד.</dd>
+            <dt>הבעיה</dt><dd>לידים, משימות ומסמכים מפוזרים, ומעקבים נופלים.</dd>
+          </dl>
+          <ul class="features">
+            <li>לוח לידים ותיקים לפי שלב, עם סימון של מה שמתעכב</li>
+            <li>יומן, משימות, הסכמים וגבייה</li>
+            <li>תקשורת ואוטומציות, כרגע כהדמיה בלי שליחה אמיתית</li>
+          </ul>
+          <a class="btn btn--dark" href="#contact">לשמוע על המערכת</a>
         </div>
-      </section>
-
-      <section class="section partners-section" aria-labelledby="partners-title">
-        <div class="section-shell partners-card">
-          <div>
-            <p class="eyebrow">שיתופי פעולה</p>
-            <h2 id="partners-title">מחפשים נכס דיגיטלי שאפשר לבנות נכון?</h2>
-          </div>
-          <p>
-            אפשר לפנות לגבי רעיון למיזם, שיתוף פעולה, בדיקת כדאיות או עניין עסקי
-            באחד הנכסים של ל.א.ה דיגיטל.
-          </p>
+        <div class="product-shot"><img src="./assets/orion-mobile.jpg" alt="מערכת ORION CRM בטלפון" width="390" height="780" loading="lazy"></div>
+      </article>
+      <article id="estimate" class="product product--boq product--flip reveal">
+        <div class="product-copy">
+          <p class="badge">בפיתוח</p>
+          <h3>אומדן מחירים</h3>
+          <p>מחירון, אומדנים ומאגר ספקים במקום אחד.</p>
+          <dl class="about">
+            <dt>למי</dt><dd>צוותי הנדסה ורכש.</dd>
+            <dt>הבעיה</dt><dd>אומדן שנבנה מקבצים מפוזרים לוקח זמן וקשה לבדוק.</dd>
+          </dl>
+          <ul class="features">
+            <li>מחירון לפי דיסציפלינות, עם ייבוא מאקסל</li>
+            <li>בניית אומדן בארבעה שלבים: פרויקט, פריטים, שעות וסיכום</li>
+            <li>מאגר ספקים, ייצוא לאקסל ול־PDF</li>
+          </ul>
+          <a class="btn btn--dark" href="#contact">לשמוע על המערכת</a>
         </div>
-      </section>
-
-      <section id="contact" class="section-shell contact" aria-labelledby="contact-title">
-        <div>
-          <p class="eyebrow">יצירת קשר</p>
-          <h2 id="contact-title">שיחה קצרה. בדיקה חדה.</h2>
-          <p>
-            האתר מוכן לחיבור מייל ווואטסאפ רשמיים. עד אז, אזור הפנייה נשאר מסודר
-            ונקי בלי להציג פרטים לא מאושרים.
-          </p>
+        <div class="product-shot"><img src="./assets/estimate-mobile.jpg" alt="מערכת אומדן מחירים בטלפון" width="390" height="780" loading="lazy"></div>
+      </article>
+      <article id="payments" class="product product--pay reveal">
+        <div class="product-copy">
+          <p class="badge">אב טיפוס</p>
+          <h3>הוראות תשלום</h3>
+          <p>מעקב אחרי הוראת תשלום לספק, מהקליטה ועד התשלום.</p>
+          <dl class="about">
+            <dt>למי</dt><dd>מחלקת רכש בקבוצה עם כמה חברות.</dd>
+            <dt>הבעיה</dt><dd>מעקב בקובץ אקסל, שבו קשה לראות איפה כל תשלום תקוע.</dd>
+          </dl>
+          <ul class="features">
+            <li>קליטת הוראה מ־PDF, ואישור המשתמש לפני השמירה</li>
+            <li>בדיקות כמו חשבונית כפולה וחריגה מהחוזה</li>
+            <li>ישיבת תשלומים והעברה להנהלת חשבונות</li>
+          </ul>
+          <a class="btn btn--dark" href="#contact">לשמוע על המערכת</a>
         </div>
+        <div class="product-shot"><img src="./assets/payments-mobile.jpg" alt="מערכת הוראות תשלום בטלפון" width="390" height="780" loading="lazy"></div>
+      </article>
+    </section>
 
-        <div class="contact-box">
-          <a class="button primary full" href="mailto:REPLACE_WITH_REAL_EMAIL">שליחת פנייה עסקית</a>
-          <a class="button outline full" href="https://wa.me/REPLACE_WITH_PHONE" target="_blank" rel="noopener">
-            פתיחת שיחה בוואטסאפ
-          </a>
-          <p class="contact-note">יש להחליף את פרטי הקשר לפני פרסום האתר לציבור.</p>
+    <section id="method" class="wrap section" aria-labelledby="method-title">
+      <h2 id="method-title" class="title reveal">איך נכס מקבל עוד השקעה</h2>
+      <ol class="steps reveal">
+        <li><h3>צורך ברור</h3><p>יש קהל עם בעיה אמיתית, לא רק רעיון שנשמע מעניין.</p></li>
+        <li><h3>אפשר למדוד</h3><p>פניות, שימוש, איכות לידים או עניין עסקי.</p></li>
+        <li><h3>תפעול פשוט</h3><p>לא תלוי בעבודה ידנית כבדה כדי להמשיך לפעול.</p></li>
+        <li><h3>שווי עתידי</h3><p>אפשר להחזיק, להשביח, לשתף פעולה או למכור.</p></li>
+      </ol>
+    </section>
+
+    <section id="faq" class="wrap section faq" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="title reveal">שאלות שכדאי לשאול</h2>
+      <div class="reveal">
+        <details><summary>אתם בונים אתרים ללקוחות?</summary><p>אנחנו לא סוכנות לבניית אתרים. העיקר אצלנו הוא נכסים ומערכות שפותרים צורך ברור.</p></details>
+        <details><summary>מה זה נכס דיגיטלי?</summary><p>אתר, מחשבון או מערכת שפותרים צורך ברור, אפשר למדוד את השימוש בהם, ויש להם ערך לאורך זמן.</p></details>
+        <details><summary>אפשר לשתף פעולה, להשקיע או לקנות?</summary><p>אפשר לפנות בכל אחד מהשלושה. נדבר על הנכס הרלוונטי ונבדוק אם זה מתאים.</p></details>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap section" aria-labelledby="contact-title">
+      <div class="cta reveal">
+        <h2 id="contact-title">בואו נדבר על נכס</h2>
+        <p>בחרו נושא והמייל ייפתח עם כותרת מוכנה.</p>
+        <div class="actions">
+          <a class="btn btn--white" href="mailto:lemarketingx@gmail.com?subject=%5B%D7%90%D7%AA%D7%A8%20%D7%9C.%D7%90.%D7%94%5D%20%D7%A9%D7%99%D7%AA%D7%95%D7%A3%20%D7%A4%D7%A2%D7%95%D7%9C%D7%94">שיתוף פעולה</a>
+          <a class="btn btn--white" href="mailto:lemarketingx@gmail.com?subject=%5B%D7%90%D7%AA%D7%A8%20%D7%9C.%D7%90.%D7%94%5D%20%D7%A8%D7%9B%D7%99%D7%A9%D7%AA%20%D7%A0%D7%9B%D7%A1">רכישה או השקעה</a>
+          <a class="btn btn--white" href="mailto:lemarketingx@gmail.com?subject=%5B%D7%90%D7%AA%D7%A8%20%D7%9C.%D7%90.%D7%94%5D%20%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A0%D7%9B%D7%A1">הנכס הבא</a>
         </div>
-      </section>
-    </main>
+        <p class="email-row">
+          <span dir="ltr">lemarketingx@gmail.com</span>
+          <button type="button" class="copy-btn" data-copy="lemarketingx@gmail.com" hidden>העתקה</button>
+        </p>
+        <p class="sr-only" role="status" id="copy-status"></p>
+      </div>
+    </section>
+  </main>
 
-    <footer class="footer">
-      <span>© <span id="year"></span> ל.א.ה דיגיטל</span>
-      <span>בונים נכסים דיגיטליים מדידים.</span>
-    </footer>
-
-    <script>
-      document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
-  </body>
+  <footer class="wrap site-footer">
+    <span>© <span id="year">2026</span> ל.א.ה דיגיטל</span>
+    <span>נכסים דיגיטליים בבעלות ובהפעלה שלנו.</span>
+  </footer>
+</body>
 </html>
