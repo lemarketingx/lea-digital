@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ל.א.ה דיגיטל | בונים נכסים דיגיטליים ומחזיקים בהם</title>
-  <meta name="description" content="ל.א.ה דיגיטל בונה ומפעילה נכסים דיגיטליים: FINZO, אתר מחשבונים ומדריכים לכסף של משק הבית, ו-BOQ Pro, מערכת הנדסה ורכש בפיתוח.">
+  <meta name="description" content="ל.א.ה דיגיטל בונה ומפעילה נכסים דיגיטליים: FINZO למחשבונים ומדריכים פיננסיים, תכל׳ס להשוואת מוצרים ודפדף לבניית דפי נחיתה בעברית.">
   <meta property="og:title" content="ל.א.ה דיגיטל | בונים נכסים דיגיטליים ומחזיקים בהם">
   <meta property="og:description" content="לא עוד בונה אתרים. נכסים משלנו, בהפעלה שלנו.">
   <meta property="og:type" content="website">
@@ -30,6 +30,7 @@
       <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">תפריט</button>
       <nav id="nav" class="nav" aria-label="ניווט ראשי">
         <a href="#assets">הנכסים</a>
+        <a href="#systems">מערכות</a>
         <a href="#method">איך זה עובד</a>
         <a href="#faq">שאלות</a>
         <a href="#contact" class="btn btn--dark btn--small">דברו איתנו</a>
@@ -50,6 +51,7 @@
         <div class="tabs" role="group" aria-label="בחירת נכס לתצוגה" hidden>
           <button type="button" aria-pressed="true" data-show="finzo">FINZO</button>
           <button type="button" aria-pressed="false" data-show="takls">תכל׳ס</button>
+          <button type="button" aria-pressed="false" data-show="dafdef">דפדף</button>
         </div>
         <div class="panes">
           <div class="pane is-active" data-pane="finzo">
@@ -59,6 +61,10 @@
           <div class="pane" data-pane="takls">
             <a class="desk" href="https://affiliate-product-comparison-websit.vercel.app/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="noopener"><img src="./assets/takls-home.jpg" alt="דף הבית של תכל׳ס במחשב" width="1440" height="900"></a>
             <img class="phone" src="./assets/takls-mobile.jpg" alt="דף הבית של תכל׳ס בטלפון" width="390" height="780">
+          </div>
+          <div class="pane" data-pane="dafdef">
+            <a class="desk" href="https://sell-lake.vercel.app/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="noopener"><img src="./assets/dafdef-home.jpg" alt="דף הבית של דפדף במחשב" width="1440" height="900"></a>
+            <img class="phone" src="./assets/dafdef-mobile.jpg" alt="דף הבית של דפדף בטלפון" width="390" height="780">
           </div>
         </div>
       </div>
@@ -87,15 +93,38 @@
         <div class="product-shot"><img src="./assets/takls-mobile.jpg" alt="תכל׳ס בטלפון" width="390" height="780" loading="lazy"></div>
       </article>
 
-      <article id="boq" class="product product--boq reveal">
+      <article id="dafdef" class="product product--dafdef reveal">
         <div class="product-copy">
+          <p class="badge">בטא פתוחה</p>
+          <h3>דפדף</h3>
+          <p>בונה דפי נחיתה בעברית בעזרת AI. מתארים את העסק, עורכים את הדף ומורידים קובץ HTML עצמאי.</p>
+          <a class="btn btn--dark" href="https://sell-lake.vercel.app/?utm_source=lea-digital&amp;utm_medium=referral&amp;utm_campaign=assets" target="_blank" rel="noopener">לאתר דפדף</a>
+        </div>
+        <div class="product-shot"><img src="./assets/dafdef-mobile.jpg" alt="דפדף בטלפון" width="390" height="780" loading="lazy"></div>
+      </article>
+    </section>
+
+    <section id="systems" class="wrap section" aria-labelledby="systems-title">
+      <h2 id="systems-title" class="title reveal">עוד מערכות</h2>
+      <p class="lead reveal">מערכות לתהליכים עסקיים, בלי שמות ונתונים. אפשר לפרט בשיחה.</p>
+      <div class="systems reveal">
+        <article id="boq" class="system system--main">
           <p class="badge">בפיתוח</p>
           <h3 dir="ltr">BOQ Pro</h3>
-          <p>מערכת לחברות הנדסה.</p>
-          <a class="btn btn--dark" href="#contact">עניין במערכת</a>
-        </div>
-        <ul class="chips"><li>תמחור כתבי כמויות</li><li>השוואת הצעות</li><li>מאגר ספקים</li></ul>
-      </article>
+          <p>הנדסה ורכש במקום אחד.</p>
+          <ul class="chips"><li>תמחור כתבי כמויות</li><li>השוואת הצעות</li><li>מאגר ספקים</li></ul>
+        </article>
+        <article class="system">
+          <p class="badge">אב טיפוס</p>
+          <h3>תשלומים לספקים</h3>
+          <p>מעקב אחרי הזמנות תשלום לספקים, מהבקשה ועד הביצוע.</p>
+        </article>
+        <article class="system">
+          <p class="badge">הדגמה</p>
+          <h3>לידים ותיקי משכנתא</h3>
+          <p>ניהול פניות ותיקים לתחום המשכנתאות, לצד אתר שירותים פיננסיים.</p>
+        </article>
+      </div>
     </section>
 
     <section id="method" class="wrap section" aria-labelledby="method-title">
@@ -111,7 +140,7 @@
     <section id="faq" class="wrap section faq" aria-labelledby="faq-title">
       <h2 id="faq-title" class="title reveal">שאלות שכדאי לשאול</h2>
       <div class="reveal">
-        <details><summary>אתם בונים אתרים ללקוחות?</summary><p>לא. אנחנו בונים נכסים דיגיטליים משלנו ומפעילים אותם.</p></details>
+        <details><summary>אתם בונים אתרים ללקוחות?</summary><p>אנחנו לא סוכנות לבניית אתרים. העיקר אצלנו הוא נכסים ומערכות שפותרים צורך ברור.</p></details>
         <details><summary>מה זה נכס דיגיטלי?</summary><p>אתר, מחשבון או מערכת שפותרים צורך ברור, אפשר למדוד את השימוש בהם, ויש להם ערך לאורך זמן.</p></details>
         <details><summary>אפשר לשתף פעולה, להשקיע או לקנות?</summary><p>אפשר לפנות בכל אחד מהשלושה. נדבר על הנכס הרלוונטי ונבדוק אם זה מתאים.</p></details>
       </div>
